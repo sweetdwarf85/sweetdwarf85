@@ -10,8 +10,8 @@ ai only knows what we know
 ![Git](https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)
 
 ##  GitHub Stats
-![Alper's GitHub stats](https://github-readme-stats.vercel.app/api?username=KULLANICI_ADIN&show_icons=true&theme=radial)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=KULLANICI_ADIN&layout=compact&theme=radial)
+![dwarf's GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=sweetdwarf85&show_icons=true&theme=radial)
+![Top Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=sweetdwarf85&layout=compact&theme=radial)
 
 ---
  **How to reach me:** sweetdwarf85@gmail.com
