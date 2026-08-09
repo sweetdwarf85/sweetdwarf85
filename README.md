@@ -12,7 +12,6 @@ ai only knows what we know
 ##  GitHub Stats
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=sweetdwarf85&theme=tokyonight)
 
-![GitHub Trophy](https://github-profile-trophy.vercel.app/?username=sweetdwarf85&theme=onedark)
 
 ---
  **How to reach me:** sweetdwarf85@gmail.com
